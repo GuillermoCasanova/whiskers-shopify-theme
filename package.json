@@ -2,9 +2,9 @@
   "name": "Whiskers-Slate",
   "version": "0.0.1",
   "devDependencies": {
-    "@shopify/slate-tools": "0.13.0"
+    "@shopify/slate-tools": "1.0.0-beta.19"
   },
   "dependencies": {
-    "lodash": "^4.17.11"
+    "lodash": "^4.17.23"
   }
 }
